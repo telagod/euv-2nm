@@ -1,0 +1,272 @@
+[
+  {
+    "grain_vertices": 14278,
+    "anchor": "Reveal 00",
+    "parts": 1041,
+    "verts": 116942,
+    "faces": 97691,
+    "vertex_error_um": 0.9364123144410033,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 22448,
+    "anchor": "Raised floor",
+    "parts": 1077,
+    "verts": 58376,
+    "faces": 55224,
+    "vertex_error_um": 1.8080643790582096,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 182598,
+    "anchor": "Face Lower turn",
+    "parts": 2861,
+    "verts": 263680,
+    "faces": 232628,
+    "vertex_error_um": 1.2738693155750025,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 116116,
+    "anchor": "Optics bulkhead",
+    "parts": 1878,
+    "verts": 162996,
+    "faces": 147861,
+    "vertex_error_um": 0.2657993663748928,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 42532,
+    "anchor": "Optical cap",
+    "parts": 923,
+    "verts": 79512,
+    "faces": 73007,
+    "vertex_error_um": 0.48434504756763597,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 6388,
+    "anchor": "Face mask",
+    "parts": 18,
+    "verts": 7116,
+    "faces": 2459,
+    "vertex_error_um": 0.003839941346661803,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 1856,
+    "anchor": "Reticle shoe",
+    "parts": 80,
+    "verts": 3776,
+    "faces": 3112,
+    "vertex_error_um": 0.0163483757005041,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 11336,
+    "anchor": "Mover A",
+    "parts": 377,
+    "verts": 37076,
+    "faces": 27628,
+    "vertex_error_um": 0.016291491393498985,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 192,
+    "anchor": "Feed shoe",
+    "parts": 6,
+    "verts": 576,
+    "faces": 588,
+    "vertex_error_um": 0.052979076852380826,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 12488,
+    "anchor": "Mover B",
+    "parts": 380,
+    "verts": 40380,
+    "faces": 30504,
+    "vertex_error_um": 0.016291491393498985,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 16040,
+    "anchor": "Metrology socket",
+    "parts": 300,
+    "verts": 29336,
+    "faces": 27446,
+    "vertex_error_um": 0.11838542574027723,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 600,
+    "anchor": "Load ledge",
+    "parts": 18,
+    "verts": 708,
+    "faces": 606,
+    "vertex_error_um": 0.0033579312967732446,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 600,
+    "anchor": "Load ledge.001",
+    "parts": 18,
+    "verts": 708,
+    "faces": 606,
+    "vertex_error_um": 0.0033579312967732446,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 1440,
+    "anchor": "Stage pin",
+    "parts": 6,
+    "verts": 1440,
+    "faces": 1212,
+    "vertex_error_um": 0.0030026352909693797,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 1920,
+    "anchor": "Load lock pin",
+    "parts": 9,
+    "verts": 1920,
+    "faces": 1692,
+    "vertex_error_um": 0.004140524948895615,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 536,
+    "anchor": "Blade Outer",
+    "parts": 6,
+    "verts": 656,
+    "faces": 572,
+    "vertex_error_um": 0.02674209701895943,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 536,
+    "anchor": "Blade Inner",
+    "parts": 6,
+    "verts": 656,
+    "faces": 572,
+    "vertex_error_um": 0.02674209701895943,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 1104,
+    "anchor": "Valve disc",
+    "parts": 8,
+    "verts": 1544,
+    "faces": 1362,
+    "vertex_error_um": 0.0008731452296657605,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 336,
+    "anchor": "Moving carriage",
+    "parts": 6,
+    "verts": 336,
+    "faces": 324,
+    "vertex_error_um": 0.007450580596923828,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 3688,
+    "anchor": "Drive seal",
+    "parts": 93,
+    "verts": 5428,
+    "faces": 4824,
+    "vertex_error_um": 0.09413091579848082,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 3688,
+    "anchor": "Drive seal.001",
+    "parts": 93,
+    "verts": 5428,
+    "faces": 4824,
+    "vertex_error_um": 0.2063816724105325,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 2008,
+    "anchor": "Blade bearing",
+    "parts": 34,
+    "verts": 5912,
+    "faces": 5162,
+    "vertex_error_um": 0.046455876421541274,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 3688,
+    "anchor": "Drive seal.002",
+    "parts": 93,
+    "verts": 5428,
+    "faces": 4824,
+    "vertex_error_um": 0.2884070886654698,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 3688,
+    "anchor": "Drive seal.003",
+    "parts": 93,
+    "verts": 5428,
+    "faces": 4824,
+    "vertex_error_um": 0.3338429660768728,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 2008,
+    "anchor": "Blade bearing.001",
+    "parts": 34,
+    "verts": 5940,
+    "faces": 5179,
+    "vertex_error_um": 0.05814306242128685,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 32,
+    "anchor": "ID rim W17",
+    "parts": 16,
+    "verts": 1328,
+    "faces": 1265,
+    "vertex_error_um": 0.05358384159401507,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 32,
+    "anchor": "ID rim W16",
+    "parts": 16,
+    "verts": 1788,
+    "faces": 1614,
+    "vertex_error_um": 0.007593325843296393,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 0,
+    "anchor": "Exit · conical barrel",
+    "parts": 423,
+    "verts": 66576,
+    "faces": 66404,
+    "vertex_error_um": 0.5183960109205386,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 2532,
+    "anchor": "LL · pressure plate",
+    "parts": 46,
+    "verts": 5580,
+    "faces": 4802,
+    "vertex_error_um": 0.009878167619740788,
+    "material_errors": 0
+  },
+  {
+    "grain_vertices": 12782,
+    "anchor": "untouched",
+    "parts": 537,
+    "verts": 1220882,
+    "faces": 655014,
+    "vertex_error_um": 0.0,
+    "material_errors": 0
+  }
+]

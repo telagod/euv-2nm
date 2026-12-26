@@ -1,0 +1,362 @@
+{
+  "gauge_grid": {
+    "total": 876,
+    "clear": 788,
+    "blocked": {
+      "outbound Catch tube": 34,
+      "outbound Nozzle": 9,
+      "outbound Nozzle.001": 8,
+      "outbound Sn feed": 37
+    },
+    "IF_plane_mm": {
+      "rms": 5.22964,
+      "max_abs": 11.75263
+    },
+    "IF_line_mm": {
+      "rms": 5.18086,
+      "max_abs": 11.58781
+    },
+    "direction_mrad": {
+      "rms": 5.35339,
+      "max_abs": 12.42515
+    },
+    "length_error_um": {
+      "rms": 5.20116,
+      "max_abs": 20.2595
+    }
+  },
+  "gauge_edge": {
+    "total": 4768,
+    "clear": 4319,
+    "blocked": {
+      "outbound Catch tube": 175,
+      "outbound Nozzle": 48,
+      "outbound Nozzle.001": 50,
+      "outbound Sn feed": 176
+    },
+    "IF_plane_mm": {
+      "rms": 5.50442,
+      "max_abs": 12.56394
+    },
+    "IF_line_mm": {
+      "rms": 5.43959,
+      "max_abs": 12.35365
+    },
+    "direction_mrad": {
+      "rms": 5.6264,
+      "max_abs": 13.29687
+    },
+    "length_error_um": {
+      "rms": 5.58292,
+      "max_abs": 23.2051
+    }
+  },
+  "blocked_by_gap_mm": {
+    "27": {
+      "26": "Nozzle",
+      "27": "Nozzle",
+      "28": "Nozzle",
+      "29": "Nozzle",
+      "30": "Nozzle",
+      "62": "Nozzle.001",
+      "63": "Nozzle.001",
+      "64": "Nozzle.001",
+      "65": "Nozzle.001",
+      "66": "Nozzle.001",
+      "99": "Nozzle",
+      "100": "Nozzle",
+      "101": "Nozzle",
+      "102": "Nozzle",
+      "136": "Nozzle.001",
+      "137": "Nozzle.001",
+      "138": "Nozzle.001",
+      "170": "Catch tube",
+      "171": "Catch tube",
+      "172": "Catch tube",
+      "173": "Catch tube",
+      "174": "Catch tube",
+      "175": "Catch tube",
+      "176": "Catch tube",
+      "207": "Sn feed",
+      "208": "Sn feed",
+      "209": "Sn feed",
+      "210": "Sn feed",
+      "211": "Sn feed",
+      "212": "Sn feed",
+      "213": "Sn feed",
+      "245": "Catch tube",
+      "246": "Catch tube",
+      "247": "Catch tube",
+      "248": "Catch tube",
+      "249": "Catch tube",
+      "281": "Sn feed",
+      "282": "Sn feed",
+      "283": "Sn feed",
+      "284": "Sn feed",
+      "285": "Sn feed",
+      "286": "Sn feed",
+      "318": "Catch tube",
+      "319": "Catch tube",
+      "320": "Catch tube",
+      "321": "Catch tube",
+      "354": "Sn feed",
+      "355": "Sn feed",
+      "356": "Sn feed",
+      "357": "Sn feed",
+      "358": "Sn feed",
+      "391": "Catch tube",
+      "392": "Catch tube",
+      "393": "Catch tube",
+      "427": "Sn feed",
+      "428": "Sn feed",
+      "429": "Sn feed",
+      "430": "Sn feed",
+      "465": "Catch tube",
+      "466": "Catch tube",
+      "467": "Catch tube",
+      "501": "Sn feed",
+      "502": "Sn feed",
+      "503": "Sn feed",
+      "537": "Catch tube",
+      "538": "Catch tube",
+      "539": "Catch tube",
+      "574": "Sn feed",
+      "575": "Sn feed",
+      "576": "Sn feed",
+      "611": "Catch tube",
+      "612": "Catch tube",
+      "613": "Catch tube",
+      "648": "Sn feed",
+      "649": "Sn feed",
+      "684": "Catch tube",
+      "685": "Catch tube",
+      "720": "Sn feed",
+      "721": "Sn feed",
+      "722": "Sn feed",
+      "757": "Catch tube",
+      "758": "Catch tube",
+      "793": "Sn feed",
+      "794": "Sn feed",
+      "830": "Catch tube",
+      "831": "Catch tube",
+      "867": "Sn feed",
+      "868": "Sn feed"
+    },
+    "100": {
+      "319": "Nozzle",
+      "320": "Nozzle",
+      "356": "Nozzle.001",
+      "392": "Nozzle",
+      "428": "Nozzle.001",
+      "429": "Nozzle.001",
+      "465": "Catch tube",
+      "466": "Catch tube",
+      "467": "Catch tube",
+      "501": "Sn feed",
+      "502": "Sn feed",
+      "503": "Sn feed",
+      "537": "Catch tube",
+      "538": "Catch tube",
+      "539": "Catch tube",
+      "574": "Sn feed",
+      "575": "Sn feed",
+      "576": "Sn feed",
+      "611": "Catch tube",
+      "612": "Catch tube",
+      "613": "Catch tube",
+      "648": "Sn feed",
+      "649": "Sn feed",
+      "684": "Catch tube",
+      "685": "Catch tube",
+      "720": "Sn feed",
+      "721": "Sn feed",
+      "722": "Sn feed",
+      "757": "Catch tube",
+      "758": "Catch tube",
+      "793": "Sn feed",
+      "794": "Sn feed",
+      "830": "Catch tube",
+      "831": "Catch tube",
+      "867": "Sn feed",
+      "868": "Sn feed"
+    },
+    "160": {
+      "538": "Nozzle",
+      "575": "Nozzle.001",
+      "612": "Nozzle",
+      "648": "Nozzle.001",
+      "684": "Catch tube",
+      "685": "Catch tube",
+      "720": "Sn feed",
+      "721": "Sn feed",
+      "722": "Sn feed",
+      "757": "Catch tube",
+      "758": "Catch tube",
+      "793": "Sn feed",
+      "794": "Sn feed",
+      "830": "Catch tube",
+      "831": "Catch tube",
+      "867": "Sn feed",
+      "868": "Sn feed"
+    },
+    "220": {
+      "757": "Nozzle",
+      "794": "Nozzle.001",
+      "830": "Catch tube",
+      "831": "Catch tube",
+      "867": "Sn feed",
+      "868": "Sn feed"
+    },
+    "260": {
+      "831": "Nozzle",
+      "867": "Nozzle.001"
+    },
+    "275": {
+      "831": "Nozzle",
+      "867": "Nozzle.001"
+    },
+    "280": {},
+    "290": {},
+    "300": {},
+    "310": {}
+  },
+  "edge_blocked_280mm": {
+    "4675": "Nozzle",
+    "4676": "Nozzle",
+    "4750": "Nozzle.001"
+  },
+  "current_grid": {
+    "total": 876,
+    "clear": 876,
+    "blocked": {},
+    "IF_plane_mm": {
+      "rms": 5.17533,
+      "max_abs": 11.75263
+    },
+    "IF_line_mm": {
+      "rms": 5.12773,
+      "max_abs": 11.58781
+    },
+    "direction_mrad": {
+      "rms": 5.29499,
+      "max_abs": 12.42515
+    },
+    "length_error_um": {
+      "rms": 5.10188,
+      "max_abs": 20.2595
+    }
+  },
+  "current_edge": {
+    "total": 4768,
+    "clear": 4768,
+    "blocked": {},
+    "IF_plane_mm": {
+      "rms": 5.46464,
+      "max_abs": 12.60728
+    },
+    "IF_line_mm": {
+      "rms": 5.40102,
+      "max_abs": 12.35365
+    },
+    "direction_mrad": {
+      "rms": 5.58248,
+      "max_abs": 13.29687
+    },
+    "length_error_um": {
+      "rms": 5.50152,
+      "max_abs": 23.2051
+    }
+  },
+  "flight": {
+    "release_mm": 300.0000571832006,
+    "feed_to_focus_ms": 4.285327338667418,
+    "pitch_correction_mrad": 0.2860565642352021,
+    "straight_drop_at_focus_um": 90.06261948833868,
+    "miss_um_by_speed_m_s": {
+      "66.5": 9.775173100749837,
+      "69.3": 1.8478040723876021,
+      "70": 0.059604644775390625,
+      "70.7": 1.7285989264361317,
+      "73.5": 8.34466357315229
+    },
+    "one_radius_pointing_budget_urad": 41.66665872455698,
+    "terminal": "Reservoir",
+    "catch_ms": 8.570654249151264,
+    "catch_offset_mm": 0.1801848417721637,
+    "catch_radius_mm": 13.999999616904717,
+    "return_end_offset_mm": 0.30493736542427097,
+    "return_bore_mm": 7.999999705683871
+  },
+  "observations": {
+    "recovered": {
+      "collector.csv": 88,
+      "edge.csv": 449
+    },
+    "gauge_r_phi_axial_mm": {
+      "Catch tube": [
+        34,
+        [
+          101.2,
+          327.4
+        ],
+        [
+          122.64658,
+          152.23562
+        ],
+        [
+          72.16789200901985,
+          281.7127853631973
+        ]
+      ],
+      "Nozzle": [
+        9,
+        [
+          52.3,
+          76.8
+        ],
+        [
+          128.86027,
+          148.5863
+        ],
+        [
+          36.632679868489504,
+          56.18536612018943
+        ]
+      ],
+      "Nozzle.001": [
+        8,
+        [
+          52.3,
+          76.8
+        ],
+        [
+          306.39452,
+          326.12055
+        ],
+        [
+          36.54140734579414,
+          56.252155220136046
+        ]
+      ],
+      "Sn feed": [
+        37,
+        [
+          101.2,
+          327.4
+        ],
+        [
+          305.11233,
+          334.70137
+        ],
+        [
+          72.0715974457562,
+          281.3946381211281
+        ]
+      ]
+    },
+    "hardware_min_mm": 299.99882355332375,
+    "slab_half_mm": 23.999951779842377,
+    "largest_in_slab_mm": 290.97984561253514,
+    "radial_margin_mm": 9.018977940788597
+  }
+}

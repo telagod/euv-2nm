@@ -1,0 +1,9 @@
+{
+  "frames": 5111,
+  "fixed": 970,
+  "moving_arm_samples": 1762,
+  "tip_pairs": 25656,
+  "pin_to_fork_xy_mm": 16.32334577143192,
+  "valve_to_fork_z_mm": 70.00006782263519,
+  "hits": {}
+}

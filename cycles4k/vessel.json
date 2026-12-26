@@ -1,0 +1,191 @@
+{
+  "frame": 804,
+  "top": [
+    {
+      "grid": [
+        220,
+        241
+      ],
+      "through": 0,
+      "first_hits": {
+        "LL · inner ceiling": 40656,
+        "Lock lintel": 7038,
+        "Pressure seat": 288,
+        "Cap head": 10,
+        "View rim": 144,
+        "Optical viewport": 4880,
+        "LL · window seat": 4
+      },
+      "core_l": 37.10282841616096
+    },
+    {
+      "grid": [
+        440,
+        461
+      ],
+      "through": 0,
+      "first_hits": {
+        "LL · inner ceiling": 155986,
+        "Lock lintel": 26408,
+        "Pressure seat": 1148,
+        "Cap head": 40,
+        "View rim": 564,
+        "Optical viewport": 18688,
+        "LL · window seat": 6
+      },
+      "core_l": 37.12916399700415
+    },
+    {
+      "grid": [
+        880,
+        901
+      ],
+      "through": 0,
+      "first_hits": {
+        "LL · inner ceiling": 608966,
+        "Lock lintel": 104146,
+        "Pressure seat": 4286,
+        "Cap washer": 48,
+        "Cap head": 120,
+        "View rim": 2280,
+        "LL · window seat": 50,
+        "Optical viewport": 72984
+      },
+      "core_l": 37.11683266135569
+    }
+  ],
+  "panels": {
+    "Outer_slit": {
+      "grid": [
+        402,
+        108
+      ],
+      "through": 0,
+      "first_hits": {
+        "LL · jamb seal Outer": 2160,
+        "LL · sill seal Outer": 3056,
+        "Blade Outer": 38200
+      }
+    },
+    "Outer_wall": {
+      "grid": [
+        940,
+        363
+      ],
+      "through": 0,
+      "first_hits": {
+        "Outer gate -1": 15980,
+        "Outer jamb -1": 14904,
+        "Guide block": 113648,
+        "LL · jamb seal Outer": 8640,
+        "LL · sill seal Outer": 12224,
+        "Blade Outer": 152800,
+        "Lock lintel": 8552,
+        "Outer jamb 1": 14472
+      }
+    },
+    "front": {
+      "grid": [
+        882,
+        363
+      ],
+      "through": 0,
+      "first_hits": {
+        "LL · front sill": 62622,
+        "LL · front stanchion": 48472,
+        "LL · front viewport": 209072
+      }
+    },
+    "Inner_slit": {
+      "grid": [
+        402,
+        108
+      ],
+      "through": 0,
+      "first_hits": {
+        "LL · jamb seal Inner": 2160,
+        "LL · sill seal Inner": 3056,
+        "Blade Inner": 38200
+      }
+    },
+    "Inner_wall": {
+      "grid": [
+        940,
+        363
+      ],
+      "through": 0,
+      "first_hits": {
+        "Inner gate -1": 15980,
+        "Inner jamb -1": 14904,
+        "Guide block": 113929,
+        "LL · jamb seal Inner": 8640,
+        "LL · sill seal Inner": 12224,
+        "Blade Inner": 152800,
+        "Lock lintel": 8271,
+        "Inner jamb 1": 14472
+      }
+    },
+    "rear": {
+      "grid": [
+        882,
+        363
+      ],
+      "through": 0,
+      "first_hits": {
+        "Pump wall": 182579,
+        "Lock lintel": 104076,
+        "Pressure seat": 33511
+      }
+    }
+  },
+  "outer_inner_controls": {
+    "690": [
+      "open",
+      "Blade Inner"
+    ],
+    "804": [
+      "Blade Outer",
+      "Blade Inner"
+    ],
+    "875": [
+      "Blade Outer",
+      "open"
+    ]
+  },
+  "actuator_views": {
+    "690": [
+      "Valve insert Outer",
+      "Valve insert Outer",
+      "Plunger.002",
+      "Plunger.003"
+    ],
+    "804": [
+      "Plunger",
+      "Plunger.001",
+      "Plunger.002",
+      "Plunger.003"
+    ],
+    "875": [
+      "Plunger",
+      "Plunger.001",
+      "Valve insert Inner",
+      "Valve insert Inner"
+    ]
+  },
+  "slot_l": 3.125954222723366,
+  "pane_l": 0.47041193211161725,
+  "silicon_l": 0.05477996936933275,
+  "estimate_l": 40.658418846821334,
+  "pump": {
+    "time_s": 3.715460548509689,
+    "model_l": 41.0,
+    "speed_l_s": 164.0,
+    "min_speed_l_s": 133.71499641651434,
+    "old_speed_72_l_s_excess_pa": 140.6834356771512,
+    "excess_pa_by_volume_percent": {
+      "90": 0.005941165812082258,
+      "100": 0.03140899381746392,
+      "110": 0.12267291201630179
+    }
+  }
+}

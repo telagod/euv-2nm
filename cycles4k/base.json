@@ -1,0 +1,938 @@
+{
+  "inventory": {
+    "blender": "4.0.2",
+    "scenes": 9,
+    "collections": 42,
+    "objects": 4321,
+    "unique_meshes": 808,
+    "unique_faces": 138241,
+    "external": [],
+    "scene_sizes": {
+      "01  整机 · Cleanroom": 4185,
+      "02  拆壳 · Cutaway": 3832,
+      "03  光路 · False color": 1266,
+      "04  晶圆 · Twin stage": 722,
+      "05  传片 · Hand-off": 692,
+      "06  集光 · Collector": 251,
+      "07  厂务 · Subfab": 2757,
+      "08  掩模 · Reticle underside": 374,
+      "09  检修 · Closed chambers": 2577
+    }
+  },
+  "projection_check": {
+    "cabinet_m": [
+      10.299999237060547,
+      3.200000047683716,
+      3.4000000953674316
+    ],
+    "front_landmarks_observed_predicted_px": [
+      [
+        "X1",
+        130,
+        131.03737816185628
+      ],
+      [
+        "X2",
+        177,
+        178.509503806679
+      ],
+      [
+        "X3",
+        225,
+        226.96809206888514
+      ],
+      [
+        "X4",
+        266,
+        268.2208525278036
+      ],
+      [
+        "X12",
+        740,
+        738.6472704989238
+      ],
+      [
+        "X13",
+        800,
+        799.4750430468216
+      ],
+      [
+        "X14",
+        861,
+        860.983611653152
+      ],
+      [
+        "X15",
+        922,
+        921.9151498924181
+      ],
+      [
+        "Z0",
+        452,
+        451.91269257489375
+      ],
+      [
+        "Z12",
+        388,
+        387.43352967150065
+      ],
+      [
+        "HMI X",
+        770,
+        769.227842886471
+      ],
+      [
+        "HMI Z",
+        480,
+        479.30587775567
+      ]
+    ],
+    "rms_px": 1.1430877801293318,
+    "rms_pct_width": 0.1272926258495915,
+    "max_abs_px": 2.2208525278035722
+  },
+  "optical": {
+    "BTS": [
+      {
+        "object": "Face Lower turn",
+        "hit_m": [
+          6.664399147033691,
+          -0.24000000953674316,
+          -0.9999998211860657
+        ],
+        "normal": [
+          0.7071067094802856,
+          0.0,
+          0.7071068286895752
+        ],
+        "segment_m": 2.815600402927848,
+        "incidence_deg": 45.000014912617424
+      },
+      {
+        "object": "Face FFA",
+        "hit_m": [
+          6.664398670196533,
+          -0.24000003933906555,
+          0.1711338311433792
+        ],
+        "normal": [
+          -0.9783446788787842,
+          0.0,
+          -0.20698249340057373
+        ],
+        "segment_m": 1.171133646116951,
+        "incidence_deg": 78.05444560842191
+      }
+    ],
+    "BTS_included_m": 4.466728286209633,
+    "laser_axis_miss_mm": 0.0010951086298628524,
+    "EUV": [
+      {
+        "object": "Face collector",
+        "hit_m": [
+          6.698275089263916,
+          -0.23999999463558197,
+          0.4279855489730835
+        ],
+        "normal": [
+          -0.6632617115974426,
+          0.0,
+          0.7483875155448914
+        ],
+        "segment_m": 0.29195698554610444,
+        "incidence_deg": 9.88389673848646
+      },
+      {
+        "object": "Face I1",
+        "hit_m": [
+          5.565252304077148,
+          -0.23999997973442078,
+          2.2649989128112793
+        ],
+        "normal": [
+          0.19375444948673248,
+          0.0,
+          -0.9810500741004944
+        ],
+        "segment_m": 2.1583231206478013,
+        "incidence_deg": 20.493238114003727
+      },
+      {
+        "object": "Face I2",
+        "hit_m": [
+          5.4199910163879395,
+          -0.23999996483325958,
+          1.3799996376037598
+        ],
+        "normal": [
+          -0.03942321613430977,
+          0.0,
+          0.9992226362228394
+        ],
+        "segment_m": 0.8968414185713436,
+        "incidence_deg": 11.580631841533517
+      },
+      {
+        "object": "Face I3",
+        "hit_m": [
+          5.199987411499023,
+          -0.2399999499320984,
+          2.273000717163086
+        ],
+        "normal": [
+          -0.06222175061702728,
+          0.0,
+          -0.9980623722076416
+        ],
+        "segment_m": 0.9197023903357144,
+        "incidence_deg": 17.40735352435009
+      },
+      {
+        "object": "Face I4",
+        "hit_m": [
+          4.868382930755615,
+          -0.2399999499320984,
+          1.4080017805099487
+        ],
+        "normal": [
+          0.13030612468719482,
+          0.0,
+          0.9914737939834595
+        ],
+        "segment_m": 0.9263825978479827,
+        "incidence_deg": 13.487415752125976
+      },
+      {
+        "object": "Face mask",
+        "hit_m": [
+          4.748981952667236,
+          -0.2399999499320984,
+          2.5439999103546143
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "segment_m": 1.1422557918188478,
+        "incidence_deg": 6.000152138674244
+      },
+      {
+        "object": "Face P1",
+        "hit_m": [
+          4.673935890197754,
+          -0.23999996483325958,
+          1.8299967050552368
+        ],
+        "normal": [
+          -0.17762641608715057,
+          0.0,
+          0.9840980172157288
+        ],
+        "segment_m": 0.7179362540575467,
+        "incidence_deg": 16.231667939873915
+      },
+      {
+        "object": "Face P2",
+        "hit_m": [
+          4.439979553222656,
+          -0.23999996483325958,
+          2.2999958992004395
+        ],
+        "normal": [
+          0.19200901687145233,
+          0.0,
+          -0.9813931584358215
+        ],
+        "segment_m": 0.5250093395390155,
+        "incidence_deg": 15.393154643775425
+      },
+      {
+        "object": "Face P3",
+        "hit_m": [
+          4.4049787521362305,
+          -0.2399999499320984,
+          1.8369942903518677
+        ],
+        "normal": [
+          -0.2621062397956848,
+          0.0,
+          0.965039074420929
+        ],
+        "segment_m": 0.4643226736303078,
+        "incidence_deg": 19.518180798660218
+      },
+      {
+        "object": "Face P4",
+        "hit_m": [
+          4.059980392456055,
+          -0.2399999499320984,
+          2.334989309310913
+        ],
+        "normal": [
+          0.4694153666496277,
+          0.0,
+          -0.8829774856567383
+        ],
+        "segment_m": 0.6058241570159062,
+        "incidence_deg": 6.71688316187141
+      },
+      {
+        "object": "Face P5",
+        "hit_m": [
+          4.466972351074219,
+          -0.239999920129776,
+          1.2900019884109497
+        ],
+        "normal": [
+          0.07940390706062317,
+          0.0,
+          0.9968425631523132
+        ],
+        "segment_m": 1.1214459028989556,
+        "incidence_deg": 25.833754488300237
+      },
+      {
+        "object": "Face P6",
+        "hit_m": [
+          4.656973838806152,
+          -0.2399999052286148,
+          1.6140069961547852
+        ],
+        "normal": [
+          -0.26208966970443726,
+          0.0,
+          -0.9650435447692871
+        ],
+        "segment_m": 0.3756059281240897,
+        "incidence_deg": 15.19397095965222
+      },
+      {
+        "object": "Exposed fields A",
+        "hit_m": [
+          4.656972885131836,
+          -0.2399999052286148,
+          1.1070120334625244
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "segment_m": 0.5069949685219084,
+        "incidence_deg": 0.0
+      }
+    ],
+    "EUV_length_m": 10.652601528555524,
+    "IF_miss_mm": 0.0028908334836900175,
+    "wafer_xy_miss_mm": 0.027179865068113165,
+    "launch_perturbation_mrad": 0.3,
+    "P6_tip_0.1deg_shift_mm": 1.7695426943427595,
+    "perturbed_radii_mm": [
+      3.1957626342773438,
+      3.194373086830945,
+      3.1956881053684216,
+      3.197091553999123,
+      3.1971931101936266,
+      3.197091553999123,
+      3.1956881053684216,
+      3.194373086830945
+    ],
+    "mask_wafer_z_m": 1.4369878768920898
+  },
+  "process": {
+    "wafer_mm": {
+      "A": 300.00001192092896,
+      "B": 300.00001192092896,
+      "Vacuum": 300.00001192092896
+    },
+    "mask_field_mm": [
+      104.00000214576721,
+      131.99999928474426
+    ],
+    "wafer_pitch_mm": [
+      26.0,
+      33.0
+    ],
+    "magnification_ratio": [
+      4.000000082529509,
+      3.9999999783255835
+    ],
+    "complete_fields_in_drawing": 61,
+    "gate": {
+      "Outer": {
+        "width_mm": 401.99998766183853,
+        "height_mm": 108.00004005432129,
+        "radial_margin_mm": 50.99998787045479
+      },
+      "Inner": {
+        "width_mm": 401.99998766183853,
+        "height_mm": 108.00004005432129,
+        "radial_margin_mm": 50.99998787045479
+      }
+    },
+    "test_seconds_at_220": 16.363636363636363,
+    "ms_per_shot_budget": 170.45454545454544,
+    "nominal_96_field_J": 24.7104,
+    "mean_W_at_wafer": 1.51008,
+    "k1": 0.31777777777777777
+  },
+  "kinematics": {
+    "Atmosphere": {
+      "steps": 341,
+      "links_m": [
+        0.36399998885393126,
+        0.3760000229303203
+      ],
+      "fork_m": 0.4149999532785734,
+      "wrist_min_max_m": [
+        0.34000000704737265,
+        0.5616129264841301
+      ],
+      "extension_margin_mm": 178.3870853001215,
+      "fold_margin_mm": 327.9999729709836
+    },
+    "Vacuum": {
+      "steps": 341,
+      "links_m": [
+        0.36400006497163606,
+        0.376000029587047
+      ],
+      "fork_m": 0.4149999532785734,
+      "wrist_min_max_m": [
+        0.34000166749254673,
+        0.6457561644216708
+      ],
+      "extension_margin_mm": 94.24393013701227,
+      "fold_margin_mm": 328.0017028771358
+    },
+    "exchange": {
+      "steps": 361,
+      "body_mm": [
+        543.0002212524414,
+        471.89998626708984,
+        176.51206254959106
+      ],
+      "sway_mm": 384.99999046325684,
+      "min_body_gap_mm": 184.41802543509402,
+      "min_bed_margin_mm": 94.99955177307129,
+      "base_gap_mm": 3.4999847412109375
+    }
+  },
+  "static_interface_families": [
+    "10 CO2 stop / 17 Machined flange",
+    "10 Collector gasket / 11 Plasma vessel",
+    "10 Cradle pin / 11 Plasma vessel",
+    "10 Injector flange / 11 Plasma vessel",
+    "10 Intermediate focus stop / 11 Plasma vessel",
+    "15 Column wall / 18 Seal bolt",
+    "15 Port shoulder / 18 Seal bolt",
+    "15 Vacuum tie / 18 Illuminator bench",
+    "15 Vacuum tie / 18 Optics bulkhead",
+    "15 Vacuum tie / 18 Projection bench",
+    "19 BTS collar / 32 BTS vacuum pipe",
+    "19 BTS vacuum pipe / 81 Pipe bridge",
+    "32 BTS vacuum pipe / 81 Pipe bridge"
+  ],
+  "static_pairs_object_object_aabbXYZmm_facepairs": {
+    "10 CO2 stop / 17 Machined flange": [
+      [
+        "10 CO2 stop",
+        "17 Machined flange.006",
+        125.261,
+        122.0,
+        55.485,
+        117
+      ]
+    ],
+    "10 Collector gasket / 11 Plasma vessel": [
+      [
+        "10 Collector gasket",
+        "11 Plasma vessel.001",
+        686.49,
+        364.982,
+        336.426,
+        535
+      ]
+    ],
+    "10 Cradle pin / 11 Plasma vessel": [
+      [
+        "10 Cradle pin",
+        "11 Plasma vessel.001",
+        78.0,
+        41.743,
+        78.0,
+        27
+      ],
+      [
+        "10 Cradle pin.002",
+        "11 Plasma vessel.001",
+        78.0,
+        34.962,
+        78.0,
+        27
+      ]
+    ],
+    "10 Injector flange / 11 Plasma vessel": [
+      [
+        "10 Injector flange.001",
+        "11 Plasma vessel.001",
+        208.794,
+        210.633,
+        250.581,
+        165
+      ]
+    ],
+    "10 Intermediate focus stop / 11 Plasma vessel": [
+      [
+        "10 Intermediate focus stop",
+        "11 Plasma vessel.001",
+        212.161,
+        116.0,
+        145.621,
+        95
+      ]
+    ],
+    "15 Column wall / 18 Seal bolt": [
+      [
+        "15 Column wall",
+        "18 Seal bolt.043",
+        24.0,
+        11.5,
+        24.0,
+        8
+      ],
+      [
+        "15 Column wall",
+        "18 Seal bolt.044",
+        24.0,
+        11.5,
+        24.0,
+        8
+      ],
+      [
+        "15 Column wall",
+        "18 Seal bolt.045",
+        24.0,
+        11.5,
+        24.0,
+        8
+      ],
+      [
+        "15 Column wall",
+        "18 Seal bolt.046",
+        24.0,
+        11.5,
+        24.0,
+        8
+      ],
+      [
+        "15 Column wall",
+        "18 Seal bolt.047",
+        24.0,
+        11.5,
+        24.0,
+        8
+      ],
+      [
+        "15 Column wall.001",
+        "18 Seal bolt.017",
+        12.924,
+        11.5,
+        24.0,
+        17
+      ],
+      [
+        "15 Column wall.001",
+        "18 Seal bolt.018",
+        24.0,
+        11.5,
+        24.0,
+        8
+      ],
+      [
+        "15 Column wall.001",
+        "18 Seal bolt.019",
+        24.0,
+        11.5,
+        24.0,
+        8
+      ],
+      [
+        "15 Column wall.001",
+        "18 Seal bolt.020",
+        24.0,
+        11.5,
+        24.0,
+        8
+      ],
+      [
+        "15 Column wall.001",
+        "18 Seal bolt.021",
+        24.0,
+        11.5,
+        24.0,
+        8
+      ],
+      [
+        "15 Column wall.001",
+        "18 Seal bolt.022",
+        9.196,
+        11.5,
+        20.708,
+        17
+      ]
+    ],
+    "15 Port shoulder / 18 Seal bolt": [
+      [
+        "15 Port shoulder",
+        "18 Seal bolt",
+        24.0,
+        10.0,
+        24.0,
+        8
+      ],
+      [
+        "15 Port shoulder.001",
+        "18 Seal bolt.005",
+        24.0,
+        10.0,
+        24.0,
+        8
+      ],
+      [
+        "15 Port shoulder.001",
+        "18 Seal bolt.006",
+        24.0,
+        10.0,
+        24.0,
+        8
+      ],
+      [
+        "15 Port shoulder.001",
+        "18 Seal bolt.007",
+        24.0,
+        10.0,
+        24.0,
+        8
+      ],
+      [
+        "15 Port shoulder.001",
+        "18 Seal bolt.008",
+        24.0,
+        10.0,
+        24.0,
+        8
+      ],
+      [
+        "15 Port shoulder.001",
+        "18 Seal bolt.009",
+        24.0,
+        10.0,
+        24.0,
+        8
+      ],
+      [
+        "15 Port shoulder.001",
+        "18 Seal bolt.010",
+        24.0,
+        10.0,
+        24.0,
+        8
+      ],
+      [
+        "15 Port shoulder.001",
+        "18 Seal bolt.011",
+        24.0,
+        10.0,
+        24.0,
+        10
+      ]
+    ],
+    "15 Vacuum tie / 18 Illuminator bench": [
+      [
+        "15 Vacuum tie.005",
+        "18 Illuminator bench",
+        48.0,
+        14.0,
+        21.0,
+        56
+      ]
+    ],
+    "15 Vacuum tie / 18 Optics bulkhead": [
+      [
+        "15 Vacuum tie",
+        "18 Optics bulkhead",
+        48.0,
+        2.0,
+        48.0,
+        30
+      ],
+      [
+        "15 Vacuum tie.001",
+        "18 Optics bulkhead",
+        48.0,
+        2.0,
+        48.0,
+        46
+      ],
+      [
+        "15 Vacuum tie.002",
+        "18 Optics bulkhead",
+        45.0,
+        2.0,
+        48.0,
+        49
+      ],
+      [
+        "15 Vacuum tie.003",
+        "18 Optics bulkhead",
+        48.0,
+        2.0,
+        48.0,
+        55
+      ],
+      [
+        "15 Vacuum tie.004",
+        "18 Optics bulkhead",
+        48.0,
+        2.0,
+        48.0,
+        60
+      ],
+      [
+        "15 Vacuum tie.005",
+        "18 Optics bulkhead",
+        48.0,
+        2.0,
+        48.0,
+        60
+      ]
+    ],
+    "15 Vacuum tie / 18 Projection bench": [
+      [
+        "15 Vacuum tie.004",
+        "18 Projection bench",
+        48.0,
+        14.0,
+        24.0,
+        43
+      ]
+    ],
+    "19 BTS collar / 32 BTS vacuum pipe": [
+      [
+        "19 BTS collar",
+        "32 BTS vacuum pipe.001",
+        25.999,
+        91.0,
+        182.0,
+        197
+      ],
+      [
+        "19 BTS collar.001",
+        "32 BTS vacuum pipe.001",
+        25.999,
+        91.0,
+        182.0,
+        196
+      ],
+      [
+        "19 BTS collar.002",
+        "32 BTS vacuum pipe.001",
+        26.0,
+        91.0,
+        182.0,
+        194
+      ],
+      [
+        "19 BTS collar.003",
+        "32 BTS vacuum pipe.001",
+        26.0,
+        91.0,
+        182.0,
+        192
+      ],
+      [
+        "19 BTS collar.004",
+        "32 BTS vacuum pipe.003",
+        182.0,
+        91.0,
+        26.0,
+        181
+      ],
+      [
+        "19 BTS collar.005",
+        "32 BTS vacuum pipe.003",
+        182.0,
+        91.0,
+        26.0,
+        181
+      ],
+      [
+        "19 BTS collar.006",
+        "32 BTS vacuum pipe.003",
+        182.0,
+        91.0,
+        26.0,
+        181
+      ],
+      [
+        "19 BTS collar.007",
+        "32 BTS vacuum pipe.003",
+        182.0,
+        91.0,
+        26.0,
+        185
+      ]
+    ],
+    "19 BTS vacuum pipe / 81 Pipe bridge": [
+      [
+        "19 BTS vacuum pipe",
+        "81 Pipe bridge",
+        57.0,
+        91.0,
+        182.0,
+        193
+      ],
+      [
+        "19 BTS vacuum pipe",
+        "81 Pipe bridge.001",
+        56.999,
+        91.0,
+        182.0,
+        194
+      ]
+    ],
+    "32 BTS vacuum pipe / 81 Pipe bridge": [
+      [
+        "32 BTS vacuum pipe.001",
+        "81 Pipe bridge",
+        57.0,
+        91.0,
+        182.0,
+        192
+      ],
+      [
+        "32 BTS vacuum pipe.001",
+        "81 Pipe bridge.001",
+        56.999,
+        91.0,
+        182.0,
+        195
+      ]
+    ]
+  },
+  "pin_hardware_pairs": [],
+  "beam_valve": {
+    "n": 280,
+    "closest_mm": [
+      49.00002479553223,
+      "Cross member.002",
+      "Foreline valve"
+    ],
+    "foreline_mm": [
+      49.00002479553223,
+      "Cross member.002",
+      "Foreline valve"
+    ]
+  },
+  "joints": {
+    "signed_axial_mm": {
+      "Track sill.001 / Track runner": 0.0,
+      "Track surround / Track runner": 21.0,
+      "Lower beam.001 / Rear lath": 0.0,
+      "Rear lath / Upper beam.001": 0.0,
+      "Lower beam.001 / Rear service skin": 0.0,
+      "Rear service skin / Upper beam.001": 0.0,
+      "Upright.004 / Rear service skin": -0.0001,
+      "Mount.017 / Service rail": 11.8756,
+      "Sensor beam / Metrology socket": 0.0,
+      "Metrology socket / Handling wall": 0.0001,
+      "Port shoulder / Projection bench": -0.0,
+      "Port shoulder.001 / Illuminator bench": -0.0,
+      "BTS platform.001 / Turn frame": 0.0,
+      "Turn frame / BTS adapter.001": 0.0,
+      "BTS vacuum pipe.002 / BTS vacuum pipe": 75.0003,
+      "Machined flange.003 / Machined flange.002": 20.9999
+    },
+    "bolt_to_tie_min_mm": 5.562829483800584,
+    "bolt_to_tie_interferences": 0,
+    "bolt_tie_pairs": 318,
+    "pin_min_radius_mm": [
+      373.472,
+      373.472,
+      374.9915,
+      374.9915
+    ],
+    "neck_signed_gap_mm": [
+      -0.00011548399925231934,
+      0.0002407468855381012
+    ],
+    "port_wall_hits_center_16x22mm_16x25mm": {
+      "Sn feed": [
+        0,
+        0,
+        16
+      ],
+      "Catch tube": [
+        0,
+        0,
+        16
+      ]
+    }
+  },
+  "collector": {
+    "grid": {
+      "total": 876,
+      "clear": 876,
+      "blocked": {},
+      "IF_plane_mm": {
+        "rms": 5.17533,
+        "max_abs": 11.75263
+      },
+      "IF_line_mm": {
+        "rms": 5.12773,
+        "max_abs": 11.58781
+      },
+      "direction_mrad": {
+        "rms": 5.29499,
+        "max_abs": 12.42515
+      },
+      "length_error_um": {
+        "rms": 5.10188,
+        "max_abs": 20.2595
+      }
+    },
+    "drawn": {
+      "total": 8,
+      "clear": 8,
+      "blocked": {},
+      "IF_plane_mm": {
+        "rms": 0.00442,
+        "max_abs": 0.00792
+      },
+      "IF_line_mm": {
+        "rms": 0.00419,
+        "max_abs": 0.00766
+      },
+      "direction_mrad": {
+        "rms": 0.00436,
+        "max_abs": 0.00784
+      },
+      "length_error_um": {
+        "rms": 0.15493,
+        "max_abs": 0.3441
+      },
+      "draw_hit_mm": {
+        "rms": 0.00034,
+        "max_abs": 0.00052
+      },
+      "draw_end_mm": {
+        "rms": 0.00442,
+        "max_abs": 0.00792
+      }
+    },
+    "stop_radius_mm": 40.9999981555951,
+    "grid_all_reflected_max_IF_plane_mm": 11.75263
+  }
+}

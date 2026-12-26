@@ -1,0 +1,74 @@
+{
+  "engine": "CYCLES",
+  "device": "OPTIX",
+  "size": [
+    3840,
+    2160
+  ],
+  "pairs": [
+    {
+      "reel": "Field",
+      "frame": 110,
+      "samples": 36,
+      "rms": 0.14670539524443932,
+      "max": 1,
+      "different_pixels": 501414
+    },
+    {
+      "reel": "Focus",
+      "frame": 69,
+      "samples": 24,
+      "rms": 0.09160110063953646,
+      "max": 2,
+      "different_pixels": 195965
+    },
+    {
+      "reel": "Interior",
+      "frame": 243,
+      "samples": 24,
+      "rms": 1.572732760996877,
+      "max": 8,
+      "different_pixels": 5378412
+    },
+    {
+      "reel": "Machine",
+      "frame": 281,
+      "samples": 24,
+      "rms": 1.3354559685863558,
+      "max": 46,
+      "different_pixels": 6019423
+    },
+    {
+      "reel": "Mask",
+      "frame": 107,
+      "samples": 36,
+      "rms": 0.11960045797289032,
+      "max": 21,
+      "different_pixels": 339479
+    },
+    {
+      "reel": "Plasma",
+      "frame": 171,
+      "samples": 24,
+      "rms": 0.08244340596892635,
+      "max": 2,
+      "different_pixels": 158379
+    },
+    {
+      "reel": "Resist",
+      "frame": 266,
+      "samples": 24,
+      "rms": 0.18298193824745174,
+      "max": 23,
+      "different_pixels": 623069
+    },
+    {
+      "reel": "Tin",
+      "frame": 294,
+      "samples": 24,
+      "rms": 0.07138774047930597,
+      "max": 1,
+      "different_pixels": 120303
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "main": 4896,
+  "finite_shutter": 97,
+  "additional": 326,
+  "interior": 648,
+  "plates": 5870,
+  "reels": {
+    "Machine": {
+      "frames": 3240,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "samples": 24,
+      "seconds": 22263.82,
+      "camera": "Program",
+      "example": "camera/Machine-0281.png"
+    },
+    "Shell": {
+      "frames": 65,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "samples": 24,
+      "seconds": 623.06,
+      "camera": "Program"
+    },
+    "Valve": {
+      "frames": 93,
+      "resolution": [
+        1152,
+        648
+      ],
+      "samples": 24,
+      "seconds": 89.96,
+      "camera": "LL • butterfly"
+    },
+    "Tin": {
+      "frames": 312,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "samples": 24,
+      "seconds": 1141.03,
+      "camera": "Sn · telecentric",
+      "example": "camera/Tin-0294.png"
+    },
+    "Plasma": {
+      "frames": 480,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "samples": 24,
+      "seconds": 4550.91,
+      "camera": "Tracking microscope",
+      "example": "camera/Plasma-0171.png"
+    },
+    "Reticle": {
+      "frames": 168,
+      "resolution": [
+        1664,
+        936
+      ],
+      "samples": 24,
+      "seconds": 277.97,
+      "camera": "RS • synchronized insert"
+    },
+    "Field": {
+      "frames": 240,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "samples": 36,
+      "seconds": 1801.8,
+      "camera": "On-axis field · cutaway inspection",
+      "example": "camera/Field-0110.png"
+    },
+    "Mask": {
+      "frames": 144,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "samples": 36,
+      "seconds": 383.82,
+      "camera": "Section to plan",
+      "example": "camera/Mask-0107.png"
+    },
+    "Focus": {
+      "frames": 120,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "samples": 24,
+      "seconds": 475.98,
+      "camera": "Readout",
+      "example": "camera/Focus-0069.png"
+    },
+    "Resist": {
+      "frames": 360,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "samples": 24,
+      "seconds": 1676.03,
+      "camera": "Readout",
+      "example": "camera/Resist-0266.png"
+    },
+    "Interior": {
+      "frames": 648,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "samples": 24,
+      "seconds": 4101.06,
+      "camera": "Inspection",
+      "example": "camera/Interior-0243.png"
+    }
+  }
+}

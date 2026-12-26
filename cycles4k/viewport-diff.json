@@ -1,0 +1,95 @@
+{
+  "engine": "CYCLES",
+  "device": "CPU",
+  "size": [
+    768,
+    432
+  ],
+  "samples": 3,
+  "pairs": [
+    {
+      "reel": "Machine",
+      "frame": 1,
+      "rms": 0.0,
+      "max": 0,
+      "different_pixels": 0
+    },
+    {
+      "reel": "Machine",
+      "frame": 281,
+      "rms": 0.0,
+      "max": 0,
+      "different_pixels": 0
+    },
+    {
+      "reel": "Machine",
+      "frame": 804,
+      "rms": 0.0,
+      "max": 0,
+      "different_pixels": 0
+    },
+    {
+      "reel": "Machine",
+      "frame": 1987,
+      "rms": 0.0,
+      "max": 0,
+      "different_pixels": 0
+    },
+    {
+      "reel": "Machine",
+      "frame": 2076,
+      "rms": 0.0,
+      "max": 0,
+      "different_pixels": 0
+    },
+    {
+      "reel": "Machine",
+      "frame": 2422,
+      "rms": 0.0,
+      "max": 0,
+      "different_pixels": 0
+    },
+    {
+      "reel": "Machine",
+      "frame": 2832,
+      "rms": 0.0,
+      "max": 0,
+      "different_pixels": 0
+    },
+    {
+      "reel": "Interior",
+      "frame": 1,
+      "rms": 0.0,
+      "max": 0,
+      "different_pixels": 0
+    },
+    {
+      "reel": "Interior",
+      "frame": 210,
+      "rms": 0.0,
+      "max": 0,
+      "different_pixels": 0
+    },
+    {
+      "reel": "Interior",
+      "frame": 415,
+      "rms": 0.0,
+      "max": 0,
+      "different_pixels": 0
+    },
+    {
+      "reel": "Interior",
+      "frame": 559,
+      "rms": 0.0,
+      "max": 0,
+      "different_pixels": 0
+    },
+    {
+      "reel": "Interior",
+      "frame": 610,
+      "rms": 0.0,
+      "max": 0,
+      "different_pixels": 0
+    }
+  ]
+}

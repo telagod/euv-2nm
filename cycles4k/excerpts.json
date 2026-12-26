@@ -1,0 +1,20 @@
+[
+  {
+    "file": "Source-4K.mp4",
+    "first": 1633,
+    "last": 2424,
+    "frames": 792,
+    "seconds": 33.0,
+    "h264_packets_match": true,
+    "chapters": 4
+  },
+  {
+    "file": "Exposure-4K.mp4",
+    "first": 3121,
+    "last": 3984,
+    "frames": 864,
+    "seconds": 36.0,
+    "h264_packets_match": true,
+    "chapters": 4
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "collector": {
+    "bvh_objects": 840,
+    "included_new_source_objects": 559,
+    "clear": 5644,
+    "mirror_vertices": 174720,
+    "polished_patches": 138240,
+    "obstructions": {},
+    "worst_if_mm": 6.106869774322576,
+    "rms_if_mm": 3.1470282056309014
+  },
+  "collector_control": {
+    "bvh_objects": 840,
+    "included_new_source_objects": 559,
+    "clear": 5644,
+    "mirror_vertices": 58240,
+    "polished_patches": 0,
+    "obstructions": {},
+    "worst_if_mm": 12.592700488968978,
+    "rms_if_mm": 5.419944731872859
+  },
+  "pneumatics": {
+    "actuators": 4,
+    "bellows": 3,
+    "bellows_limits_mm": [
+      22.72498607635498,
+      38.72501850128174
+    ],
+    "end_seating_um": 0.0,
+    "piston_radial_min_mm": 1.388597338586827,
+    "cap_min_mm": 12.50004768371582
+  },
+  "stages": {
+    "A": {
+      "burls": 1189,
+      "wafer_contact_error_um": 0.0,
+      "height_um": 64.96906280517578,
+      "recess_seating_um": 0.0,
+      "edge_mm": 4.419200616120333
+    },
+    "B": {
+      "burls": 1186,
+      "wafer_contact_error_um": 0.0,
+      "height_um": 64.96906280517578,
+      "recess_seating_um": 0.0,
+      "edge_mm": 4.418963216884758,
+      "pin_land_min_mm": 1.9800663431282828
+    }
+  },
+  "lid": {
+    "all_sockets": 312,
+    "all_heads": 619,
+    "pair_distance_peak_mm": 4.0800572486551525,
+    "port_bolts": 10,
+    "socket_xy_peak_um": 0.0,
+    "seating_peak_um": 0.11920928955078125,
+    "glass_gap_lower_mm": 0.20358060626221586,
+    "section_parts": 46,
+    "section_states": {
+      "1": true,
+      "470": false,
+      "612": true,
+      "665": false,
+      "2420": true,
+      "2900": false,
+      "3017": true,
+      "3110": false
+    }
+  },
+  "new_collections": {
+    "49 · 面板 / Dock & controls": 455,
+    "50 · 轴系 / Servo and tooling": 436,
+    "51 · 真空 / Valve internals": 231,
+    "52 · 夹持 / Chuck & optical scales": 391,
+    "53 · 背板 / Rear services": 372,
+    "54 · 高度 / Probe collars": 101,
+    "55 · 光机 / Mirror trim": 344,
+    "56 · 光源 / Thermal shield": 210,
+    "57 · 出瞳 / Exit shroud": 463,
+    "58 · 光机 / Adjustable trusses": 1186,
+    "59 · 传感 / Level head": 162,
+    "65 · 隔离 / Load lock and pump": 316,
+    "66 · 接驳 / Track metrology": 104,
+    "67 · 光源 / Source liners": 349,
+    "68 · 气闸盖 / Pressure lid": 46
+  }
+}

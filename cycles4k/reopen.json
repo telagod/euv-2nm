@@ -1,0 +1,56 @@
+{
+  "scenes": {
+    "00 · 全片  /  23 章": 0,
+    "01 · 整机  /  W17": 10681,
+    "02 · 预脉冲与锡膜": 72,
+    "03 · 等离子体与反冲": 164,
+    "04 · 单场扫描": 1142,
+    "05 · 反射式掩模": 84,
+    "06 · 空中像与离焦": 338,
+    "07 · 光刻胶吸收": 669
+  },
+  "paths": [
+    "//NXE-Cycles-4K.mp4",
+    "//reels/Field.blend",
+    "//reels/Focus.blend",
+    "//reels/Machine.blend",
+    "//reels/Mask.blend",
+    "//reels/Plasma.blend",
+    "//reels/Resist.blend",
+    "//reels/Tin.blend"
+  ],
+  "chapters": 23,
+  "native": 23,
+  "frames": 4896,
+  "blender_decoded": [
+    37,
+    1071,
+    1829,
+    2108,
+    3243,
+    3371,
+    3542,
+    3728,
+    4730
+  ],
+  "channels": {
+    "1  原生镜头": {
+      "mute": true
+    },
+    "2  全片": {
+      "mute": false
+    }
+  },
+  "native_tests": {
+    "Machine-0281.png": 281,
+    "Tin-0294.png": 1926,
+    "Plasma-0171.png": 2115,
+    "Field-0110.png": 3230,
+    "Mask-0107.png": 3467,
+    "Focus-0069.png": 3573,
+    "Resist-0266.png": 3890
+  },
+  "matrices": 154,
+  "max_pos_mm": 0.0,
+  "max_linear": 0.0
+}

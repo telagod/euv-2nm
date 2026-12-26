@@ -1,0 +1,412 @@
+{
+  "scenes": {
+    "Machine": {
+      "objects": 10681,
+      "markers": [
+        [
+          1,
+          "启动"
+        ],
+        [
+          193,
+          "剖面"
+        ],
+        [
+          313,
+          "备版"
+        ],
+        [
+          505,
+          "传片"
+        ],
+        [
+          673,
+          "抽气"
+        ],
+        [
+          844,
+          "真空"
+        ],
+        [
+          1033,
+          "落座"
+        ],
+        [
+          1225,
+          "并行"
+        ],
+        [
+          1465,
+          "光源"
+        ],
+        [
+          1633,
+          "展靶"
+        ],
+        [
+          1849,
+          "集光"
+        ],
+        [
+          2065,
+          "扫描"
+        ],
+        [
+          2353,
+          "剂量"
+        ],
+        [
+          2545,
+          "整片"
+        ],
+        [
+          2833,
+          "回程"
+        ],
+        [
+          3025,
+          "气闸"
+        ],
+        [
+          3253,
+          "出片"
+        ]
+      ],
+      "packed": 2,
+      "pattern": "TABULATED_SOBOL",
+      "camera": [
+        "Program",
+        54.5,
+        0.004000000189989805,
+        0.0020000000949949026,
+        120.0
+      ],
+      "transforms": "ed623748c6695c628ec2848131256fb849d8fbb2fb585361ba24989747e35e7c",
+      "vertices_and_grain": "3f0ae626bf3df989e26d2b05bbe0d99f15f8f69d41e5eceb935950784019084e",
+      "shapes": "c39b88e6170f15efa90efdb493c58319c26fe6aa48a9f3210a35570c43e0005e",
+      "keyframes": "8f6c99e98b83db73cffe135d6e659a1c8cad709400e6657155eeb22c77948833",
+      "meshes": 2522,
+      "reordered": {}
+    },
+    "Tin": {
+      "objects": 72,
+      "markers": [
+        [
+          1,
+          "01 | In flight"
+        ],
+        [
+          73,
+          "02 | Pre-pulse"
+        ],
+        [
+          145,
+          "03 | Expansion"
+        ],
+        [
+          313,
+          "04 | CO2"
+        ],
+        [
+          401,
+          "Peak"
+        ],
+        [
+          470,
+          "05 | Afterglow"
+        ]
+      ],
+      "packed": 1,
+      "pattern": "TABULATED_SOBOL",
+      "camera": [
+        "Sn · telecentric",
+        54.0,
+        0.009999999776482582,
+        null,
+        3000.0
+      ],
+      "transforms": "90c2e7baa743f5fce4c9b283910985f2e6fb5cc356f55d1b11bff518b362c322",
+      "vertices_and_grain": "f1731431b9cac01dbd59a872ecfac139d755cc868e6025f3f372911ddaacbc6b",
+      "shapes": "224c093e6d8d7cd1fd10ccf503fc89b90b25c0e3dc618a7a697a92fabf5ba440",
+      "keyframes": "748c4e72dec5a8d9c5dc9b22f5d3d0600465f190f9de7f6eed595eeaa7f1b6df",
+      "meshes": 3,
+      "reordered": {
+        "Sphere": 288
+      }
+    },
+    "Plasma": {
+      "objects": 164,
+      "markers": [
+        [
+          1,
+          "-20 ns"
+        ],
+        [
+          81,
+          "-10 ns"
+        ],
+        [
+          161,
+          "CO2 · peak"
+        ],
+        [
+          241,
+          "+10 ns"
+        ],
+        [
+          321,
+          "+20 ns"
+        ],
+        [
+          401,
+          "+30 ns"
+        ]
+      ],
+      "packed": 4,
+      "pattern": "TABULATED_SOBOL",
+      "camera": [
+        "Tracking microscope",
+        54.0,
+        0.009999999776482582,
+        null,
+        6000.0
+      ],
+      "transforms": "79cced5f80e707322c2fbaaa60a24f244dc61276bdf420834dc800ca901b04f8",
+      "vertices_and_grain": "5dc8c0df509271aeb588516584f0e6f013b1877ab291f3c70aebb9b95cd571fc",
+      "shapes": "65e4127471e77b9fc9cedf03b7508311e3d02b568d76f5bddac47fe87a2d741d",
+      "keyframes": "94599bc93caedb953002b76a05c8cd1cf86a67de46b93f554291202ab0be83e0",
+      "meshes": 17,
+      "reordered": {
+        "Sphere": 288
+      }
+    },
+    "Field": {
+      "objects": 1142,
+      "markers": [
+        [
+          1,
+          "Ramp"
+        ],
+        [
+          46,
+          "Field in"
+        ],
+        [
+          120,
+          "Centre line"
+        ],
+        [
+          196,
+          "Ramp down"
+        ]
+      ],
+      "packed": 3,
+      "pattern": "TABULATED_SOBOL",
+      "camera": [
+        "On-axis field · cutaway inspection",
+        48.0,
+        0.10000000149011612,
+        null,
+        6000.0
+      ],
+      "transforms": "0adf1c16c88cffcd02770a3f0537f7e8a6d3ef5caf96eca8a9aab55be9e14e44",
+      "vertices_and_grain": "8319a7c1e6fce019ff9cc7bb7ff9664a91b7b30c7ca83dc2a81eb090b8ace2b6",
+      "shapes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "keyframes": "14adfb06227ed6585755ecc417c61709405fa490874332cb2e33a92572b27f38",
+      "meshes": 294,
+      "reordered": {}
+    },
+    "Mask": {
+      "objects": 84,
+      "markers": [],
+      "packed": 1,
+      "pattern": "TABULATED_SOBOL",
+      "camera": [
+        "Section to plan",
+        54.0,
+        0.0020000000949949026,
+        null,
+        10.0
+      ],
+      "transforms": "8a2233197586a93e10462a9f3adf84790fb381106b2f7a40fabb034c8ae348c0",
+      "vertices_and_grain": "2c06a764a539e9a675ad319abc43a1c9b5c672a102b7ba99cb6538c1ac53cccd",
+      "shapes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "keyframes": "b4b1f82a2082874b8e1dc9b6a1a61bd8b71c0e6a53810cadc90548986e8b3897",
+      "meshes": 5,
+      "reordered": {}
+    },
+    "Focus": {
+      "objects": 338,
+      "markers": [],
+      "packed": 0,
+      "pattern": "AUTOMATIC",
+      "camera": [
+        "Readout",
+        54.0,
+        0.0010000000474974513,
+        null,
+        6.0
+      ],
+      "transforms": "76a1993bc749d27c35db1cdd37c8e37656a79da4c971e3db8123a2dfe514b398",
+      "vertices_and_grain": "c01550148e5fc89e2e885953f3b76f9cbefdb63a16a76d05aa79226e694340a2",
+      "shapes": "718f9171f002c88bea8e269e87779beef7a17c607a4f56907cbdf04d299f9581",
+      "keyframes": "b3e30fbb4d04590d370fa1e2a8eea9bbba11c43e9a099c0f182d80cc70cd80e1",
+      "meshes": 26,
+      "reordered": {}
+    },
+    "Resist": {
+      "objects": 669,
+      "markers": [
+        [
+          1,
+          "Entrance"
+        ],
+        [
+          145,
+          "Half dwell"
+        ],
+        [
+          288,
+          "Exit"
+        ],
+        [
+          289,
+          "Binned count • 2 nm"
+        ]
+      ],
+      "packed": 0,
+      "pattern": "TABULATED_SOBOL",
+      "camera": [
+        "Readout",
+        54.0,
+        0.0010000000474974513,
+        null,
+        6.0
+      ],
+      "transforms": "25039143ac67825fd7cabe56545e0b0c99f9f5dba7947e02e9eca24b7e84fec5",
+      "vertices_and_grain": "424f223fc19451e8b80a23010f9281079090190f5e6fe375fda12e9aa0401dc4",
+      "shapes": "59d15865962fdd534451975b9ec7369a5d7e4d090a47a607383fd88eb62d86ae",
+      "keyframes": "19e208f93946c4d7bdb89920a0e27cfcee1780c59dc72e1f9232db912f0850f8",
+      "meshes": 354,
+      "reordered": {}
+    },
+    "Interior": {
+      "objects": 10686,
+      "markers": [
+        [
+          1,
+          "A  /  进片与预对准"
+        ],
+        [
+          73,
+          "B  /  大气机械臂"
+        ],
+        [
+          145,
+          "C  /  气闸与执行器"
+        ],
+        [
+          217,
+          "D  /  顶针与静电吸附盘"
+        ],
+        [
+          289,
+          "E  /  晶圆测高探头"
+        ],
+        [
+          361,
+          "F  /  双台交错换位"
+        ],
+        [
+          433,
+          "G  /  集光与供接锡"
+        ],
+        [
+          505,
+          "H  /  照明级镜架"
+        ],
+        [
+          577,
+          "I  /  投影出射筒"
+        ]
+      ],
+      "packed": 2,
+      "pattern": "TABULATED_SOBOL",
+      "camera": [
+        "Inspection",
+        63.0,
+        0.03200000151991844,
+        9.999999747378752e-05,
+        1000.0
+      ],
+      "transforms": "7b6936ec73f29898300e0767619477b30fc5304a1abf8497cca5ebf5448ba778",
+      "vertices_and_grain": "3f0ae626bf3df989e26d2b05bbe0d99f15f8f69d41e5eceb935950784019084e",
+      "shapes": "c39b88e6170f15efa90efdb493c58319c26fe6aa48a9f3210a35570c43e0005e",
+      "keyframes": "1d21ea1f15274b6d3f3bde04c952d527e2bcabe175aeef2a7f20794f43a4785c",
+      "meshes": 2522,
+      "reordered": {}
+    }
+  },
+  "matching_csv": [
+    "models/assembly/collector.csv",
+    "models/assembly/edge.csv",
+    "models/plasma4k/energy.csv",
+    "models/plasma4k/bend.csv",
+    "models/plasma4k/moments.csv"
+  ],
+  "array_max_abs_difference": {
+    "plasma4k/sheet.xyz": 0.0,
+    "plasma4k/sheet.tri": 0.0,
+    "plasma4k/sheet.jets": 0.0,
+    "plasma4k/fields.time_ns": 0.0,
+    "plasma4k/fields.gas": 0.0,
+    "plasma4k/spectrum.wavelength_nm": 0.0,
+    "plasma4k/spectrum.frame": 0.0,
+    "plasma4k/spectrum.observed": 0.0,
+    "plasma4k/spectrum.thin": 0.0,
+    "plasma4k/spectrum.emissivity_weighted_ions": 0.0,
+    "plasma4k/spectrum.band": 0.0,
+    "plasma4k/spectrum.band_thin": 0.0,
+    "slowmotion/absorption.position_nm": 0.0,
+    "slowmotion/absorption.pulse": 0.0,
+    "slowmotion/absorption.time_ms": 0.0,
+    "slowmotion/absorption.count": 0.0,
+    "slowmotion/absorption.intensity": 6.661338147750939e-16,
+    "slowmotion/absorption.opening": 0.0
+  },
+  "numerical_differences": {
+    "microscope.resist.dose_err": [
+      7.194959694700742e-08,
+      7.194959683598512e-08
+    ],
+    "microscope.resist.ring24_48_rmse": [
+      0.006958064339548655,
+      0.00695806433954865
+    ]
+  },
+  "checked_reports": [
+    "base",
+    "checks",
+    "detail",
+    "clearance",
+    "hardware",
+    "landing",
+    "front",
+    "interfaces",
+    "vessel",
+    "meter",
+    "interior",
+    "near",
+    "cone",
+    "fixed",
+    "volume",
+    "microscope",
+    "models/assembly/source",
+    "models/plasma4k/checks"
+  ],
+  "base_versions": [
+    "4.0.2",
+    "4.2.23 LTS"
+  ],
+  "identical_callouts": 1665
+}

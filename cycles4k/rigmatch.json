@@ -1,0 +1,60 @@
+{
+  "earlier": 8045,
+  "current": 10681,
+  "matched": {
+    "A-Track": {
+      "frame": 484,
+      "rig_max": 0.0,
+      "settings_max": 0.0,
+      "motion_max": 0.0
+    },
+    "B-Robot": {
+      "frame": 738,
+      "rig_max": 0.0,
+      "settings_max": 0.0,
+      "motion_max": 0.0
+    },
+    "C-Valve": {
+      "frame": 804,
+      "rig_max": 0.0,
+      "settings_max": 0.0,
+      "motion_max": 0.0
+    },
+    "D-Chuck": {
+      "frame": 999,
+      "rig_max": 0.0,
+      "settings_max": 0.0,
+      "motion_max": 0.0
+    },
+    "E-Probe": {
+      "frame": 1166,
+      "rig_max": 0.0,
+      "settings_max": 0.0,
+      "motion_max": 0.0
+    },
+    "F-Exchange": {
+      "frame": 1364,
+      "rig_max": 0.0,
+      "settings_max": 0.0,
+      "motion_max": 0.0
+    },
+    "G-Source": {
+      "frame": 1593,
+      "rig_max": 0.0,
+      "settings_max": 0.0,
+      "motion_max": 0.0
+    },
+    "H-Relay": {
+      "frame": 1441,
+      "rig_max": 0.0,
+      "settings_max": 0.0,
+      "motion_max": 0.0
+    },
+    "I-Projection": {
+      "frame": 1441,
+      "rig_max": 0.0,
+      "settings_max": 0.0,
+      "motion_max": 0.0
+    }
+  }
+}

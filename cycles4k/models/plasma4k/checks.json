@@ -1,0 +1,143 @@
+{
+  "shock": {
+    "exact_shock_um": 466.0026030348432,
+    "steps": [
+      {
+        "dx_um": 10.0,
+        "L1_mean": 0.0295416311268807,
+        "shock_um": 472.4670395672006
+      },
+      {
+        "dx_um": 5.0,
+        "L1_mean": 0.022393173567347036,
+        "shock_um": 470.0329267827568
+      },
+      {
+        "dx_um": 2.5,
+        "L1_mean": 0.01578679632924718,
+        "shock_um": 468.507932893588
+      }
+    ]
+  },
+  "isothermal_cylinder_absolute": 8.526512829121202e-14,
+  "fields": {
+    "ledger": {
+      "mass_residual": 4.14852430335e-14,
+      "momentum_residual": 5.649092699963e-14,
+      "lab_energy_residual": 7.363034967335e-06,
+      "limiter_weighted": 0.0
+    },
+    "charge_sum_abs_e24": 1.8977785956053594e-06,
+    "ion_sum_abs_e24": 2.0258576638454429e-07,
+    "nuclei_relative": 9.297623670967425e-09,
+    "recomputed_lab_energy_relative": 6.9440954097999e-09,
+    "peak_radiation_cell_q16_fraction": 6.569589656486722e-16
+  },
+  "diagnostic": {
+    "peak_band_t": 0.375,
+    "peak_visible_volume_ns": 2.875,
+    "peak_euv_volume_ns": 0.25,
+    "transmission_at_peak": 0.836529230359322,
+    "volume_weights_ions": [
+      6.009971252157453e-15,
+      3.8049235954950877e-11,
+      1.766056718001228e-08,
+      4.040579593985605e-06,
+      6.708030425270223e-05,
+      0.0002000014217501894,
+      0.0022103282688725606,
+      0.028260894592244623,
+      0.19056322388737815,
+      0.4693905343944107,
+      0.26874524743663947,
+      0.039164471233604815,
+      0.0013841289714306684,
+      1.0030056233837975e-05,
+      1.2465420296309707e-08,
+      2.1530723562966806e-12,
+      1.0010642887624578e-16
+    ],
+    "charge_norm": 1.873070631930318e-08,
+    "spectra_peak_nm": 13.84,
+    "spectra_peak_frame": 165,
+    "integrated_peak_nm": 13.94,
+    "reference_peak_nm": 13.54972678,
+    "stationary_Z_at_25p6eV_ne9p73": 8.448619232500914,
+    "reference_Z": 10.3,
+    "observed_gate_4_vs_32_relative": 4.32239199987805e-08
+  },
+  "sensitivity": {
+    "hydro": {
+      "dx_um": 5,
+      "signal_integral": 27870814351654.4,
+      "peak_ns": 0,
+      "end_recoil_kms": 0.9144269037917,
+      "emitted_lines_mJ": 0.3754289249839,
+      "ratio": 1.0
+    },
+    "dx7": {
+      "dx_um": 7.5,
+      "signal_integral": 29734109571594.92,
+      "peak_ns": 1,
+      "end_recoil_kms": 0.8932076358074,
+      "emitted_lines_mJ": 0.40814166143650005,
+      "ratio": 1.0668547103228048
+    },
+    "dx3": {
+      "dx_um": 3.75,
+      "signal_integral": 26802943918823.9,
+      "peak_ns": 0,
+      "end_recoil_kms": 0.9341439645077,
+      "emitted_lines_mJ": 0.3519128356994,
+      "ratio": 0.9616849935076579
+    },
+    "abs24": {
+      "dx_um": 5,
+      "signal_integral": 22231028416193.055,
+      "peak_ns": 0,
+      "end_recoil_kms": 0.7607170562446,
+      "emitted_lines_mJ": 0.2829024819778,
+      "ratio": 0.7976454557695201
+    },
+    "abs36": {
+      "dx_um": 5,
+      "signal_integral": 33743844753936.266,
+      "peak_ns": 0,
+      "end_recoil_kms": 1.073193331554,
+      "emitted_lines_mJ": 0.4705931917482,
+      "ratio": 1.2107233153714163
+    },
+    "ion50": {
+      "dx_um": 5,
+      "signal_integral": 23164951353536.75,
+      "peak_ns": 0,
+      "end_recoil_kms": 0.9580480267361,
+      "emitted_lines_mJ": 0.4015953826792,
+      "ratio": 0.8311544492836712
+    },
+    "ion200": {
+      "dx_um": 5,
+      "signal_integral": 32559618905905.082,
+      "peak_ns": 1,
+      "end_recoil_kms": 0.8765329974191,
+      "emitted_lines_mJ": 0.34998330955260004,
+      "ratio": 1.168233496699832
+    },
+    "cool50": {
+      "dx_um": 5,
+      "signal_integral": 37899465149094.984,
+      "peak_ns": 0,
+      "end_recoil_kms": 0.9588321601385,
+      "emitted_lines_mJ": 0.235752081442,
+      "ratio": 1.3598262566319772
+    },
+    "cool200": {
+      "dx_um": 5,
+      "signal_integral": 18055348791706.29,
+      "peak_ns": 0,
+      "end_recoil_kms": 0.8623481125859,
+      "emitted_lines_mJ": 0.5394008300202,
+      "ratio": 0.6478227928289627
+    }
+  }
+}

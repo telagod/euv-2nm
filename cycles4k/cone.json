@@ -1,0 +1,17 @@
+{
+  "before": {
+    "count": 6480,
+    "obstructed": 2535,
+    "hits": {
+      "Objective barrel": 2513,
+      "Aperture · baffle": 22
+    },
+    "max_z_mm": 162.92190551757812
+  },
+  "after": {
+    "count": 6480,
+    "obstructed": 0,
+    "hits": {},
+    "max_z_mm": 0.0
+  }
+}

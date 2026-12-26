@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>喷嘴位置与集光镜遮挡 · NXE:3800E 研究模型</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172940;background:#f3f5f8;font:16px/1.65 system-ui,sans-serif}
+main{max-width:1150px;margin:auto;padding:32px 26px}header{display:flex;align-items:baseline;flex-wrap:wrap;justify-content:space-between;gap:4px}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(24px,3vw,33px);letter-spacing:.02em}h2{font-size:18px}small,footer{font-size:14px;color:#53667d}
+section{display:grid;grid-template-columns:1.03fr 1fr;background:white;margin:20px 0;border-radius:18px;overflow:hidden;box-shadow:0 8px 32px #142e4d0b}
+figure{background:#10253c;color:white;padding:22px 26px 16px;display:flex;flex-direction:column;justify-content:center}
+figcaption{display:flex;align-items:baseline;justify-content:space-between}figcaption span{color:#b7cbdc;font-size:13px}
+svg{max-height:470px;display:block;width:100%;margin:0 auto}text{fill:#adc8dd;font:14px system-ui}
+#read{min-height:26px;text-align:center;font:14px/1.6 system-ui;color:#d1e1ef;font-variant-numeric:tabular-nums}
+aside{padding:28px 32px}.big{font:bold 38px/1.35 system-ui}.small{font-size:14px;color:#55708a}
+.stats{display:flex;justify-content:space-between;align-items:baseline;margin-top:8px;gap:8px;flex-wrap:wrap}
+#lost{color:#a73920}button{background:white;border:1px solid #d5dfea;border-radius:8px;padding:7px 12px;font:15px system-ui;cursor:pointer;color:#174061}
+button:hover,button[aria-pressed=true]{background:#165677;color:white;border-color:#165677}
+#buttons{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:9px 0 12px}
+.list{margin:18px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px 24px}
+.item{display:flex;align-items:center;gap:8px;font-size:14px;border-bottom:1px solid #e4ebf1;padding-bottom:6px}
+i{width:11px;height:11px;border-radius:50%;display:inline-block}.item b{margin-left:auto}
+article{border-left:3px solid #14978a;background:#eef8f6;padding:12px 16px;margin-top:13px;font-size:15px}
+#result{margin-top:5px;font-size:14px;min-height:48px}footer{padding:0 3px}
+@media(max-width:795px){main{padding:18px 12px}section{grid-template-columns:1fr}aside,figure{padding:18px}button{padding:8px 4px}svg{max-height:380px}.big{font-size:32px}}
+</style>
+<main>
+<header><h1>管口离等离子体多远，才能避开反射光？</h1><small>NXE:3800E 研究模型　/　集光舱</small></header>
+<p class="small">切换圆柱对照件的管口距离，观察同一批射线的遮挡位置。每个点对应集光镜上的一条射线。</p>
+<section>
+<figure><figcaption><h2>集光镜采样位置</h2><span>半径 52.3–327.4 mm</span></figcaption>
+<svg id="plot" viewBox="-255 -255 510 510" aria-label="十二圈反射点，亮色为受阻射线">
+<g stroke="#33506b" stroke-width="1"><circle r="214" fill="none"/><path d="M-214 0H214 M0 -214V214" stroke-dasharray="3 4"/>
+<path d="M-159 -142L159 142" stroke="#9bb0c1" stroke-dasharray="3 5"/><circle r="29" fill="#081828"/></g>
+<g text-anchor="middle"><text y="-227">90°</text><text x="234" y="5">0°</text><text y="238">270°</text><text x="-233" y="5">180°</text><text y="5" style="font-size:12px">中心孔</text>
+<text x="-183" y="-155">接锡侧</text><text x="185" y="166">供锡侧</text></g>
+<g id="dots"></g></svg>
+<p id="read">悬停或点选采样点可读出半径、方位与遮挡物</p></figure>
+<aside><h2>两侧管口到等离子体的距离 / mm</h2><div id="buttons"></div>
+<div class="stats"><div><b id="lost" class="big"></b> 条受阻</div><div><b class="big" id="ok"></b> / 876 通过</div></div>
+<div class="list" id="breakdown"></div>
+<p id="result" aria-live="polite"></p>
+<article><b>为什么采用 300 mm？</b><p id="why"></p></article>
+</aside></section>
+<footer>在同一装配中用圆柱对照件移动管口并缩短管身，保持镜面和采样方向不变。图中虚线为供锡与接锡轴，浅蓝点为通过样本。右侧结论另用成品的空心喷嘴、接收锥和更密的边缘网格复验。通过条数不能换算为光功率或实际效率。</footer>
+</main>
+<script>
+const data=__DATA__;
+const labels={'Sn feed':['供锡管','#ff8858'],'Nozzle.001':['供锡喷嘴','#ffd365'],'Catch tube':['接锡管','#59ddce'],'Nozzle':['接收端头','#bf9dff']};
+const el=id=>document.getElementById(id),cases=data.cases;
+let gap=27, selected=null;
+function read(i){
+ const [r,a]=data.rays[i], k=cases[gap][i];
+ el('read').textContent='半径 '+r.toFixed(1)+' mm　方位 '+a.toFixed(2)+'°　'+(k?labels[k][0]+'遮挡':'通过');
+}
+const circles=data.rays.map(([r,a],i)=>{
+ const dot=document.createElementNS('http://www.w3.org/2000/svg','circle'),t=a*Math.PI/180;
+ dot.setAttribute('cx',.64*r*Math.cos(t));dot.setAttribute('cy',-.64*r*Math.sin(t));el('dots').append(dot);
+ dot.onpointerenter=dot.onclick=()=>{selected=i;read(i)};return dot;
+});
+function show(g){
+ gap=g;const lost=Object.values(cases[g]),n=lost.length;
+ el('lost').textContent=n;el('ok').textContent=data.rays.length-n;
+ circles.forEach((p,i)=>{const k=cases[g][i];p.setAttribute('fill',k?labels[k][1]:'#89aecd');p.setAttribute('r',k?3.6:1.85)});
+ el('breakdown').innerHTML=Object.entries(labels).map(([k,[s,c]])=>'<div class="item"><i style="background:'+c+'"></i>'+s+'<b>'+lost.filter(x=>x===k).length+'</b></div>').join('');
+ for(const b of el('buttons').children)b.setAttribute('aria-pressed',b.value==g);
+ el('result').textContent=g==27?'27 mm 时的阴影集中在供锡和接锡轴两侧，全部发生在反射后。':g==280?'原网格已全部通过。增加边缘采样后，仍有 3 条射线被端头挡住。':g==300?'采用此距离。另用成品的喷嘴模型重跑，原网格和边缘网格均通过。':'与 27 mm 相比，受阻样本减少 '+(Object.keys(cases[27]).length-n)+' 条。此处只统计原网格。';
+ if(selected!==null)read(selected);
+}
+for(const g of Object.keys(cases)){const b=document.createElement('button');b.value=b.textContent=g;b.onclick=()=>show(g);el('buttons').append(b)}
+el('why').textContent='280 mm 时，更密的网格在最外圈发现 '+Object.keys(data.edge).length+' 条受阻射线。300 mm 时，新增 '+data.clear.toLocaleString('zh-CN')+' 条全部通过，按管件所在厚度估算的径向余量为 '+data.margin.toFixed(2)+' mm。';
+show(27)
+</script></html>

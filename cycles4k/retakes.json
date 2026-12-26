@@ -1,0 +1,194 @@
+{
+  "engine": "CYCLES",
+  "device": "CPU",
+  "size": [
+    768,
+    432
+  ],
+  "pairs": [
+    {
+      "reel": "Machine",
+      "frame": 281,
+      "samples": 3,
+      "rms": 1.6883541457819855,
+      "max": 45,
+      "different_pixels": 273891
+    },
+    {
+      "reel": "Machine",
+      "frame": 804,
+      "samples": 3,
+      "rms": 0.9595905601921461,
+      "max": 45,
+      "different_pixels": 181234
+    },
+    {
+      "reel": "Machine",
+      "frame": 1166,
+      "samples": 3,
+      "rms": 1.294583338300214,
+      "max": 30,
+      "different_pixels": 189589
+    },
+    {
+      "reel": "Machine",
+      "frame": 1593,
+      "samples": 3,
+      "rms": 0.7696437267004668,
+      "max": 101,
+      "different_pixels": 169728
+    },
+    {
+      "reel": "Machine",
+      "frame": 1987,
+      "samples": 3,
+      "rms": 1.8167374879126428,
+      "max": 25,
+      "different_pixels": 272126
+    },
+    {
+      "reel": "Machine",
+      "frame": 2076,
+      "samples": 3,
+      "rms": 1.2315617033011648,
+      "max": 41,
+      "different_pixels": 162858
+    },
+    {
+      "reel": "Machine",
+      "frame": 2148,
+      "samples": 3,
+      "rms": 0.3171940408364903,
+      "max": 17,
+      "different_pixels": 74182
+    },
+    {
+      "reel": "Machine",
+      "frame": 2513,
+      "samples": 3,
+      "rms": 0.48932366866265253,
+      "max": 29,
+      "different_pixels": 83140
+    },
+    {
+      "reel": "Tin",
+      "frame": 294,
+      "samples": 3,
+      "rms": 0.004009376869372402,
+      "max": 1,
+      "different_pixels": 16
+    },
+    {
+      "reel": "Plasma",
+      "frame": 171,
+      "samples": 3,
+      "rms": 0.004701411113793959,
+      "max": 1,
+      "different_pixels": 22
+    },
+    {
+      "reel": "Field",
+      "frame": 110,
+      "samples": 3,
+      "rms": 0.007500857289823913,
+      "max": 1,
+      "different_pixels": 56
+    },
+    {
+      "reel": "Mask",
+      "frame": 107,
+      "samples": 3,
+      "rms": 0.03183922385064565,
+      "max": 3,
+      "different_pixels": 908
+    },
+    {
+      "reel": "Focus",
+      "frame": 69,
+      "samples": 3,
+      "rms": 0.0,
+      "max": 0,
+      "different_pixels": 0
+    },
+    {
+      "reel": "Resist",
+      "frame": 266,
+      "samples": 3,
+      "rms": 0.13171581068326846,
+      "max": 2,
+      "different_pixels": 15038
+    },
+    {
+      "reel": "Interior",
+      "frame": 37,
+      "samples": 3,
+      "rms": 0.4844569242414368,
+      "max": 25,
+      "different_pixels": 104216
+    },
+    {
+      "reel": "Interior",
+      "frame": 109,
+      "samples": 3,
+      "rms": 0.6630580866218041,
+      "max": 30,
+      "different_pixels": 134230
+    },
+    {
+      "reel": "Interior",
+      "frame": 181,
+      "samples": 3,
+      "rms": 0.5203025845117325,
+      "max": 48,
+      "different_pixels": 106127
+    },
+    {
+      "reel": "Interior",
+      "frame": 253,
+      "samples": 3,
+      "rms": 1.611323745746325,
+      "max": 26,
+      "different_pixels": 213338
+    },
+    {
+      "reel": "Interior",
+      "frame": 325,
+      "samples": 3,
+      "rms": 0.8884751098558323,
+      "max": 29,
+      "different_pixels": 188807
+    },
+    {
+      "reel": "Interior",
+      "frame": 397,
+      "samples": 3,
+      "rms": 0.6774289834729371,
+      "max": 27,
+      "different_pixels": 155637
+    },
+    {
+      "reel": "Interior",
+      "frame": 469,
+      "samples": 3,
+      "rms": 0.706385330864825,
+      "max": 59,
+      "different_pixels": 111932
+    },
+    {
+      "reel": "Interior",
+      "frame": 541,
+      "samples": 3,
+      "rms": 0.8597005322459867,
+      "max": 32,
+      "different_pixels": 233297
+    },
+    {
+      "reel": "Interior",
+      "frame": 613,
+      "samples": 3,
+      "rms": 0.38233881155460486,
+      "max": 12,
+      "different_pixels": 98986
+    }
+  ]
+}

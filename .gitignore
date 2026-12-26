@@ -1,0 +1,14 @@
+# Local Blender installation, user preferences and temporary renders
+/.cy/
+__pycache__/
+*.pyc
+*.blend[0-9]*
+/cycles4k/.*/
+*.zip
+
+# Complete, verified production files are distributed with the GitHub release.
+/cycles4k/**/*.blend
+/cycles4k/**/*.mp4
+/cycles4k/camera/
+/cycles4k/preview/static/
+/cycles4k/SHA256SUMS

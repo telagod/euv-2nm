@@ -1,0 +1,12 @@
+{
+  "charge_bar_error": 1.4466532288759382e-07,
+  "display_registration": 7.789792061396739e-09,
+  "blender": "4.2.23 LTS",
+  "frames": 480,
+  "unpacked_paths": [],
+  "volume_power_relative": 2.1171643771467075e-08,
+  "max_camera_um": 0.0006125381984010976,
+  "max_recoil_um": 1.907017520228985e-06,
+  "max_surface_um": 1.691160026240368e-06,
+  "max_bow_um": 4.764569894177839e-07
+}

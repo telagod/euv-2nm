@@ -1,0 +1,10 @@
+{
+  "frames": 4896,
+  "distinct_strings": 4675,
+  "unique_characters": {
+    "DejaVuSansMono.ttf": 57,
+    "NotoSansCJK-Bold.ttc": 242,
+    "NotoSansCJK-Regular.ttc": 495
+  },
+  "missing": []
+}
